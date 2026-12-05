@@ -21,7 +21,7 @@ const bookingRouter = require('./routes/bookingRoutes');
 const bookingController = require('./controllers/bookingController');
 
 const app = express();
-app.enable('trust proxy');
+app.set('trust proxy', 1);
 
 // Enable CORS for routes and origins
 app.use(
